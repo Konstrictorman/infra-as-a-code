@@ -6,3 +6,18 @@ node_modules
 # CDK asset staging directory
 .cdk.staging
 cdk.out
+
+# Environment variables and sensitive data
+.env
+.env.local
+.env.*.local
+
+# CDK context (may contain account-specific info)
+cdk.context.json
+
+# AWS credentials
+.aws/
+credentials
+
+# OS files
+.DS_Store
